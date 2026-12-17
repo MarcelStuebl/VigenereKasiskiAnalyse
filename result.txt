@@ -1,0 +1,135 @@
+=== KASISKI-ANALYSE ===
+Eingabedatei: geheim.txt
+
+--- Schritt 1: Text bereinigen (nur A-Z, Grossbuchstaben) ---
+Anzahl Buchstaben: 625
+VMGBVRHXQXVTHLKVMLLHKVABKWGEWVZEHKZHFHGIZXJWEYPNWWUVPNFKFVVG
+SGJIMVZXGEWVZSPUMXSPVVRKGIOVVPGPNKIGVEUJHXJJGZRWVMGSSMKGJRJM
+WRPZGALPGJIGCEPEAXFRGIHXFFQKIGSFHRIGYXFVVDSMUVVOWVUTLHTHCQYW
+AIDLGAKXCSIGMQFIIBKXGCPXFWRRIMWVGIOTFRVVQTFHCJWWAIJRINXMIBIB
+LHGIFNULUKEUWRKEHXJHGLXLULGEWIJEEYIWSWIVLXAQPZWOWVTRIMVIUYEE
+TAWIHXVMGMIKKGJCYXKWGCYGYQKKIBFIOGELKAQIXXFXYZGDWPVSIBVITJMV
+ZHKVZXJWEYMXTYPXHXJFWTLLLEDVRLLEGEHBYEGEHXJXNRRZWDGZXZSPVUEL
+NITWEAJIPRPLMRMEEVCFCIHHULFZIPAIFVVAGPWEKWWWRRWLOSTKILZMPKIK
+DEGJWMKTWIIGARFVQZWLGZQMWBVNIKVMGRFLLEGEHXVITNMXVITYSELIPQIB
+ULGEJHDKGEQBKWVBEGFHKVPTWRIVHXKTCJWPGVVVWUWWVZQFWRWEHWSRCTLC
+WHGJTTDXGVMGRINEEGYVGZJXF
+
+--- Schritt 2: Parallelstellen suchen (ab 3 Zeichen) ---
+   1) VMG (Laenge 3): Position 1 und 109, Abstand 108, Teiler: 2 3 4 6 9 12 18
+   2) VMG (Laenge 3): Position 1 und 307, Abstand 306, Teiler: 2 3 6 9 17 18
+   3) VMG (Laenge 3): Position 1 und 511, Abstand 510, Teiler: 2 3 5 6 10 15 17
+   4) VMG (Laenge 3): Position 1 und 610, Abstand 609, Teiler: 3 7
+   5) KVM (Laenge 3): Position 15 und 510, Abstand 495, Teiler: 3 5 9 11 15
+   6) HKV (Laenge 3): Position 20 und 362, Abstand 342, Teiler: 2 3 6 9 18 19
+   7) HKV (Laenge 3): Position 20 und 560, Abstand 540, Teiler: 2 3 4 5 6 9 10 12 15 18 20
+   8) BKW (Laenge 3): Position 24 und 552, Abstand 528, Teiler: 2 3 4 6 8 11 12 16
+   9) KWG (Laenge 3): Position 25 und 319, Abstand 294, Teiler: 2 3 6 7 14
+  10) GEWVZ (Laenge 5): Position 27 und 69, Abstand 42, Teiler: 2 3 6 7 14
+  11) GEW (Laenge 3): Position 27 und 267, Abstand 240, Teiler: 2 3 4 5 6 8 10 12 15 16 20
+  12) WVZ (Laenge 3): Position 29 und 584, Abstand 555, Teiler: 3 5 15
+  13) HGI (Laenge 3): Position 38 und 242, Abstand 204, Teiler: 2 3 4 6 12 17
+  14) ZXJWEY (Laenge 6): Position 41 und 365, Abstand 324, Teiler: 2 3 4 6 9 12 18
+  15) FVV (Laenge 3): Position 57 und 159, Abstand 102, Teiler: 2 3 6 17
+  16) FVV (Laenge 3): Position 57 und 453, Abstand 396, Teiler: 2 3 4 6 9 11 12 18
+  17) GJI (Laenge 3): Position 62 und 129, Abstand 67, Teiler:
+  18) IMV (Laenge 3): Position 64 und 293, Abstand 229, Teiler:
+  19) MVZ (Laenge 3): Position 65 und 359, Abstand 294, Teiler: 2 3 6 7 14
+  20) VZX (Laenge 3): Position 66 und 364, Abstand 298, Teiler: 2
+  21) GEW (Laenge 3): Position 69 und 267, Abstand 198, Teiler: 2 3 6 9 11 18
+  22) WVZ (Laenge 3): Position 71 und 584, Abstand 513, Teiler: 3 9 19
+  23) ZSP (Laenge 3): Position 73 und 414, Abstand 341, Teiler: 11
+  24) SPV (Laenge 3): Position 79 und 415, Abstand 336, Teiler: 2 3 4 6 7 8 12 14 16
+  25) GIO (Laenge 3): Position 85 und 213, Abstand 128, Teiler: 2 4 8 16
+  26) KIG (Laenge 3): Position 94 und 148, Abstand 54, Teiler: 2 3 6 9 18
+  27) HXJ (Laenge 3): Position 101 und 257, Abstand 156, Teiler: 2 3 4 6 12 13
+  28) HXJ (Laenge 3): Position 101 und 377, Abstand 276, Teiler: 2 3 4 6 12
+  29) HXJ (Laenge 3): Position 101 und 401, Abstand 300, Teiler: 2 3 4 5 6 10 12 15 20
+  30) VMG (Laenge 3): Position 109 und 307, Abstand 198, Teiler: 2 3 6 9 11 18
+  31) VMG (Laenge 3): Position 109 und 511, Abstand 402, Teiler: 2 3 6
+  32) VMG (Laenge 3): Position 109 und 610, Abstand 501, Teiler: 3
+  33) KGJ (Laenge 3): Position 115 und 313, Abstand 198, Teiler: 2 3 6 9 11 18
+  34) IHX (Laenge 3): Position 142 und 304, Abstand 162, Teiler: 2 3 6 9 18
+  35) FVV (Laenge 3): Position 159 und 453, Abstand 294, Teiler: 2 3 6 7 14
+  36) OWV (Laenge 3): Position 168 und 288, Abstand 120, Teiler: 2 3 4 5 6 8 10 12 15 20
+  37) WAI (Laenge 3): Position 180 und 228, Abstand 48, Teiler: 2 3 4 6 8 12 16
+  38) FWR (Laenge 3): Position 205 und 588, Abstand 383, Teiler:
+  39) WRR (Laenge 3): Position 206 und 464, Abstand 258, Teiler: 2 3 6
+  40) RIM (Laenge 3): Position 208 und 292, Abstand 84, Teiler: 2 3 4 6 7 12 14
+  41) CJW (Laenge 3): Position 225 und 573, Abstand 348, Teiler: 2 3 4 6 12
+  42) RIN (Laenge 3): Position 232 und 613, Abstand 381, Teiler: 3
+  43) EHXJ (Laenge 4): Position 256 und 400, Abstand 144, Teiler: 2 3 4 6 8 9 12 16 18
+  44) EHX (Laenge 3): Position 256 und 520, Abstand 264, Teiler: 2 3 4 6 8 11 12
+  45) HXJ (Laenge 3): Position 257 und 377, Abstand 120, Teiler: 2 3 4 5 6 8 10 12 15 20
+  46) ULGE (Laenge 4): Position 265 und 541, Abstand 276, Teiler: 2 3 4 6 12
+  47) HXV (Laenge 3): Position 305 und 521, Abstand 216, Teiler: 2 3 4 6 8 9 12 18
+  48) VMG (Laenge 3): Position 307 und 511, Abstand 204, Teiler: 2 3 4 6 12 17
+  49) VMG (Laenge 3): Position 307 und 610, Abstand 303, Teiler: 3
+  50) VIT (Laenge 3): Position 355 und 523, Abstand 168, Teiler: 2 3 4 6 7 8 12 14
+  51) VIT (Laenge 3): Position 355 und 529, Abstand 174, Teiler: 2 3 6
+  52) HKV (Laenge 3): Position 362 und 560, Abstand 198, Teiler: 2 3 6 9 11 18
+  53) HXJ (Laenge 3): Position 377 und 401, Abstand 24, Teiler: 2 3 4 6 8 12
+  54) LLE (Laenge 3): Position 384 und 390, Abstand 6, Teiler: 2 3 6
+  55) LLE (Laenge 3): Position 384 und 516, Abstand 132, Teiler: 2 3 4 6 11 12
+  56) LLEGEH (Laenge 6): Position 390 und 516, Abstand 126, Teiler: 2 3 6 7 9 14 18
+  57) EGEH (Laenge 4): Position 392 und 398, Abstand 6, Teiler: 2 3 6
+  58) EGEHX (Laenge 5): Position 398 und 518, Abstand 120, Teiler: 2 3 4 5 6 8 10 12 15 20
+  59) VMGR (Laenge 4): Position 511 und 610, Abstand 99, Teiler: 3 9 11
+  60) XVIT (Laenge 4): Position 522 und 528, Abstand 6, Teiler: 2 3 6
+Gefundene Parallelstellen: 60
+
+--- Schritt 3: Teiler der Abstaende auswerten ---
+Gewicht: Laenge 3 zaehlt 1, Laenge 4 zaehlt 2, usw.
+Bewertung: Gewicht*Teiler/Gesamtgewicht (100 = reiner Zufall)
+
+Teiler  Anzahl  Gewicht  Bewertung
+     2      48       62        165
+     3      54       69        276
+     4      26       33        176
+     5       9       11         73
+     6      46       60        480
+     7       9       14        130
+     8      13       16        170
+     9      18       26        312
+    10       7        9        120
+    11      11       12        176
+    12      25       32        512
+    13       1        1         17
+    14       8       13        242
+    15       9       11        220
+    16       6        7        149
+    17       5        5        113
+    18      15       22        528
+    19       2        2         50
+    20       6        8        213
+
+ggT aller Abstaende ab Laenge 4: 3 (0 = keine vorhanden)
+
+=== ERGEBNIS ===
+Wahrscheinliche Passwortlaenge: 6
+
+--- Schritt 4: Haeufigkeitsanalyse je Spalte ---
+Jede Spalte ist eine Caesar-Verschiebung. Alle 26 Verschiebungen
+werden mit den deutschen Buchstabenhaeufigkeiten verglichen.
+
+Spalte  1:   105 Buchstaben, haeufigster W (15 mal) -> S (Bewertung 725, zweitbeste Wahl F mit 498)
+Spalte  2:   104 Buchstaben, haeufigster I (13 mal) -> E (Bewertung 697, zweitbeste Wahl A mit 472)
+Spalte  3:   104 Buchstaben, haeufigster G (27 mal) -> C (Bewertung 857, zweitbeste Wahl P mit 517)
+Spalte  4:   104 Buchstaben, haeufigster V (18 mal) -> R (Bewertung 795, zweitbeste Wahl E mit 572)
+Spalte  5:   104 Buchstaben, haeufigster I (20 mal) -> E (Bewertung 746, zweitbeste Wahl D mit 490)
+Spalte  6:   104 Buchstaben, haeufigster X (19 mal) -> T (Bewertung 763, zweitbeste Wahl P mit 471)
+
+Gefundenes Passwort: SECRET
+
+--- Schritt 5: Entschluesselter Text ---
+DIEKRYPTOGRAPHIEISTDIEWISSENSCHAFTVONDERVERSCHLUESSELUNGDERN
+ACHRICHTENSCHONDIEALTENROEMERWOLLTENDASSDERFEINDDIEBOTSCHAFT
+ENNICHTLESENKANNWENNERDENBOTENABFAENGTDERKAISERVERSCHOBDAZUD
+IEBUCHSTABENUMDREISTELLENSPAETERERKANNTEMANDASSDIEHAEUFIGKEI
+TDERBUCHSTABENINDERDEUTSCHENSPRACHEDASGEHEIMNISVERRAETDESHALnsam
+BWURDEDIEVERSCHLUESSELUNGMITEINEMPASSWORTENTWICKELTBEIDERSIC
+HDIEVERSCHIEBUNGDERBUCHSTABENSTAENDIGAENDERTLANGEZEITGALTDAS
+VERFAHRENALSUNKNACKBARDOCHDIEWIEDERHOLUNGDESPASSWORTESHINTER
+LAESSTSPURENINDEMGEHEIMTEXTWERDIEABSTAENDEDERWIEDERHOLTENZEI
+CHENFOLGENMISSTKANNDIELAENGEDESPASSWORTESBESTIMMENUNDDANACHJ
+EDESPALTEEINZELNANGREIFEN
